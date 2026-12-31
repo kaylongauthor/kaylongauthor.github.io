@@ -79,7 +79,21 @@ section{padding:76px 0}
 footer{background:var(--paper);font-size:12px;padding:23px 0;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 footer a{font-weight:600;color:var(--wine)}
+
+/* Story preview: vertical YouTube Short, without autoplay. */
+.watch{background:linear-gradient(120deg,var(--deep),var(--wine));color:var(--cream)}
+.watch-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}
+.watch .eyebrow{color:var(--gold)}.watch .section-heading{color:var(--cream)}
+.watch .intro{color:#f0dfd5;max-width:490px}
+.watch .watch-lesson{font:500 24px/1.4 var(--serif);color:var(--gold);margin:22px 0 24px}
+.watch .watch-meta{font-size:12px;color:#ddc2b7;margin:16px 0 0}
+.short-frame{width:min(100%,295px);aspect-ratio:9/16;margin:auto;overflow:hidden;border:1px solid var(--gold);border-radius:10px;background:#16090e;box-shadow:0 14px 38px #17000b65}
+.short-frame iframe{width:100%;height:100%;display:block;border:0}
+.watch .actions{justify-content:flex-start}
+
 @media(max-width:760px){
+ .watch-grid{grid-template-columns:1fr;gap:25px;text-align:center}.watch .intro{margin-inline:auto}.watch .rule{margin-inline:auto}.watch .actions{justify-content:center}.short-frame{max-width:290px}
+
  .wrap{padding-inline:22px}.nav{min-height:68px;gap:12px}.brand{font-size:23px}.brand small{font-size:8px}
  nav{gap:12px}nav a{font-size:12px}nav .nav-cta{display:none}
  .hero{padding:42px 0 53px}.hero-grid,.book-grid,.about-grid{grid-template-columns:1fr;gap:30px}
@@ -97,7 +111,7 @@ footer a{font-weight:600;color:var(--wine)}
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#top">Kay Long<small>Author &amp; HR Professional</small></a>
-<nav aria-label="Main navigation"><a href="#book">The Book</a><a href="#about">Meet Kay</a><a href="#updates">Updates</a><a class="nav-cta" href="#updates">Get notified</a></nav>
+<nav aria-label="Main navigation"><a href="#book">The Book</a><a href="#watch">Watch</a><a href="#about">Meet Kay</a><a href="#updates">Updates</a><a class="nav-cta" href="#updates">Get notified</a></nav>
 </div></header>
 <main id="top">
 <section class="hero" aria-labelledby="title">
@@ -129,6 +143,25 @@ footer a{font-weight:600;color:var(--wine)}
 <div class="story"><b>11</b><div><h3>You're Dead to Me</h3><p>A supervisor candidate's résumé raises a very unexpected question about leadership.</p></div></div>
 <div class="story"><b>15</b><div><h3>Pack Light? Not This One</h3><p>A workplace exit that doesn't go quite as planned.</p></div></div>
 </div>
+</div>
+</section>
+
+<section id="watch" class="watch" aria-labelledby="watch-title">
+<div class="wrap watch-grid">
+<div>
+<p class="eyebrow">HR Chronicles · Case File 01</p>
+<h2 class="section-heading" id="watch-title">Watch a story.</h2>
+<div class="rule"></div>
+<h3 style="font:600 28px/1.25 var(--serif);margin:0 0 16px">You're Dead to Me</h3>
+<p class="intro">What would you do if a supervisor candidate put that line on a résumé? Watch Kay's first illustrated HR story and find out why her poker face was working overtime.</p>
+<p class="watch-lesson">Longevity does not equal leadership.</p>
+<div class="actions">
+<a class="button gold" href="https://www.youtube.com/shorts/oT6dy3SswVc" target="_blank" rel="noopener noreferrer">Watch on YouTube &rarr;</a>
+<a class="button outline" href="https://www.youtube.com/@KayLongAuthor" target="_blank" rel="noopener noreferrer">Visit the channel</a>
+</div>
+<p class="watch-meta">36-second story · Inspired by past HR experiences.</p>
+</div>
+<div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/oT6dy3SswVc?playsinline=1&amp;rel=0" title="HR Chronicles: You're Dead to Me | Kay Long" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe></div>
 </div>
 </section>
 <section id="about" class="about">
